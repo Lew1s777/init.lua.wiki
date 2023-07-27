@@ -4,7 +4,7 @@ Welcome to the ```init.lua``` wiki!
 
 installation
 ---
-see [Installation Guide](./document/install.md)
+see [Installation Guide](https://github.com/Lew1s777/init.lua/wiki/Install)
 
 usage
 ---
