@@ -7,7 +7,7 @@ Manually Install
 
 #### Dependency ####
 
-- ``neovim`` of course(I'm currently using ``aur/neovim-nightly``)
+- ``neovim`` of course(I'm currently using ``aur/neovim-nightly``)(plugin ```dropbar.nvim``` requires neovim version >= 0.10.0dev , which is the latest unstable version)
 
 - This config require ``pynvim``,install it with (your system shoud have ``python3`` configured before using this command)
 ```
