@@ -12,19 +12,19 @@ This is my personal neovim configuration.
 
 ---
 
-installation
+#### installation
 
 see [Installation Guide](https://github.com/Lew1s777/init.lua/wiki/Install)
 
 ---
 
-usage
+#### usage
 
-see [keybinds && commands](./document/usage.md)
+see [keybinds && commands](https://github.com/Lew1s777/init.lua/wiki/keybind)
 
 ---
 
-plugin list
+#### plugin list
 
 - plugin manager
   - [folke/lazy.nvim](https://github.com/folke/lazy.nvim) plugin manager
@@ -69,7 +69,7 @@ plugin list
 
 ---
 
-GUI client
+#### GUI client
 
 - [neovide](https://neovide.dev/index.html)
 
@@ -77,19 +77,19 @@ Provideing impressive animation.
 
 ---
 
-tips
+#### tips
 
 see [tips](./document/tip.md)
 
 ---
 
-troublem shooting
+#### troublem shooting
 
 see [troublem shooting](https://github.com/Lew1s777/init.lua/wiki/Trouble-shooting)
 
 ---
 
-todo
+#### todo
 
 
 - switch to lua ✓
