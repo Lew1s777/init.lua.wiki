@@ -18,7 +18,7 @@ or use ```extra/python-pynvim```
 - optional require aur/``joshuto-git`` for file manager
 - optional requrie extra/``lazygit``
 
-- ``aur/neovim-vim-compat``` for link & xxd hex support
+- ```aur/neovim-vim-compat``` for link & xxd hex support
 
 - ``pacvim-git`` optionally,game that teaches you vim commands.
 
