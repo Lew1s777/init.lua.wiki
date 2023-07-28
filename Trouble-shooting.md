@@ -1,5 +1,6 @@
 Troublem shooting
-===
+
+---
 
 - If vim suddenly becomes jammed, try running the following command in shell.
 ```
