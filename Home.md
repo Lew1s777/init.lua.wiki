@@ -85,7 +85,7 @@ see [tips](./document/tip.md)
 
 troublem shooting
 
-see [troublem shooting](./document/debug.md)
+see [troublem shooting](https://github.com/Lew1s777/init.lua/wiki/Trouble-shooting)
 
 ---
 
