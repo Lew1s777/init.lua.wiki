@@ -2,16 +2,20 @@ Welcome to the ```init.lua``` wiki!
 
 ---
 
-installation
----
+#### installation
+
 see [Installation Guide](https://github.com/Lew1s777/init.lua/wiki/Install)
 
-usage
 ---
+
+#### usage
+
 see [keybinds && commands](./document/usage.md)
 
-plugin list
 ---
+
+#### plugin list
+
 - plugin manager
   - [folke/lazy.nvim](https://github.com/folke/lazy.nvim) plugin manager
 - visual
@@ -53,22 +57,30 @@ plugin list
 - startuptime
   - [dstein64/vim-startuptime](https://github.com/dstein64/vim-startuptime) nvim startuptime
 
-GUI client
 ---
+
+#### GUI client
+
 - [neovide](https://neovide.dev/index.html)
 
 Provideing impressive animation.
 
-tips
 ---
+
+#### tips
+
 see [tips](./document/tip.md)
 
-troublem shooting
 ---
+
+#### troublem shooting
+
 see [troublem shooting](./document/debug.md)
 
-todo
 ---
+
+####todo
+
 
 - switch to lua ✓
 - switch to lazy.nvim ✓
