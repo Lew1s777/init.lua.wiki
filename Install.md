@@ -1,4 +1,4 @@
-Installation Guide
+#### Installation Guide
 
 ---
 
@@ -8,7 +8,7 @@ Here are also some suggestions that worth to checkout.
 
 ---
 
-Dependency
+#### Dependency
 
 - ```neovim``` of course(I'm currently using ```aur/neovim-nightly```)(plugin ```dropbar.nvim``` requires neovim version >= 0.10.0dev , which is the latest experimental version)
 
@@ -27,7 +27,7 @@ or use ```extra/python-pynvim```
 
 ---
 
-Install
+#### Install
 
 - save your old config(if you have)
 ```
