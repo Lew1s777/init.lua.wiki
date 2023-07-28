@@ -79,7 +79,7 @@ Provideing impressive animation.
 
 #### tips
 
-see [tips](./document/tip.md)
+see [tips](https://github.com/Lew1s777/init.lua/wiki/Install#dependency)
 
 ---
 
