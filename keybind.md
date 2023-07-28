@@ -14,7 +14,9 @@ Keybind
 ---
 - Here assumes that you understand the logic of using vim, such as switching between normal mode and insert mode
 
-- This keybind is designed for colemak layout,if ur using qwerty layout,use lua/keymapd.lua.
+- This keybind is designed for colemak layout,if ur using qwerty layout,use ```lua/keymapd.lua```(which may be out of dated).
+
+- Only basic keybinds are listed here.For my complex customization, see ```lua/keymap.lua```
 
 - The keys shown here may not be up to date,Please refer to lua/keymap.lua if you have any questions.(The key with "Class -> Function" is the configuration of the plug-in, you can find the plug-in configuration file that provides the key according to the class).
 
@@ -76,7 +78,6 @@ Keybind
 |<kbd>⌃Control</kbd><kbd>f</kbd>|call->fzf interface|<kbd>:FzfLua</kbd><kbd>↩Enter</kbd>
 |<kbd>space</kbd><kbd>t</kbd>|dev->translate|``<Plug>(coc-translator-p)``|
 |<kbd>space</kbd><kbd>r</kbd><kbd>r</kbd>|fun->rain|<kbd>:CellularAutomation</kbd><kbd>space</kbd><kbd>make_it_rain</kbd><kbd>↩Enter</kbd>
-|<kbd>space</kbd><kbd>g</kbd><kbd>g</kbd>|fun->gameoflife|<kbd>:CellularAutomation</kbd><kbd>space</kbd><kbd>game_of_life</kbd><kbd>↩Enter</kbd>
 |<kbd>⇧Shift</kbd>``\``|markdown table(insert-mode only)||
 
 Command
