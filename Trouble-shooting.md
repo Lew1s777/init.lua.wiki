@@ -7,7 +7,7 @@ Troublem shooting
 rm ~/.local/share/nvim/shada/main.shada
 ```
 
-- Use command below to debug keymap issues
+- Use command below to debug keybind
 ```
 :verbose map <the map have issue>
 ```
