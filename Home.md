@@ -20,7 +20,7 @@ see [Installation Guide](https://github.com/Lew1s777/init.lua/wiki/Install)
 
 #### usage
 
-see [keybinds && commands](https://github.com/Lew1s777/init.lua/wiki/keybind)
+see [keybinds](https://github.com/Lew1s777/init.lua/wiki/keybind) and [commands](https://github.com/Lew1s777/init.lua/wiki/plugin-command)
 
 ---
 
