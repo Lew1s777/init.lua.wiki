@@ -103,6 +103,6 @@ see [troublem shooting](https://github.com/Lew1s777/init.lua/wiki/Trouble-shooti
 
 #### antique vim-script config
 
-if you are running nvim on some antique system like `Debian 11`,it may not support lua config.therefore you need to use vim-script to customize the text editor
+if you are running nvim on some antique system like `Debian 11`(Unfortunately,that's what happening on my server),it may not support lua config.therefore you need to use vim-script to customize the text editor
 
 click [here](https://github.com/Lew1s777/init.vim) to see my old vim-script based config
